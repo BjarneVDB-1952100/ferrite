@@ -52,7 +52,7 @@ How it stays low:
 
 ## Features
 
-Everything here is in the current Windows version, 0.2.2.
+Everything here is in the current Windows version, 0.2.3.
 
 **Performance**
 - RAM limiter, CPU limiter and network limiter
@@ -85,6 +85,7 @@ Everything here is in the current Windows version, 0.2.2.
 
 **Blocking and privacy**
 - Ad and tracker blocker with the EasyList and EasyPrivacy lists
+- Pop-up blocker for clicks: when you press play, a site cannot open another site. Only a visible link that you click may do that, or a window to sign in, pay or share. A notice lets you open a blocked site anyway, or always allow it
 - Your own proxy, or Tor if it runs on your PC
 - Saved passwords and form data
 
@@ -143,6 +144,7 @@ The Android version is new, and it uses Firefox's engine (GeckoView).
 - The program has no paid certificate, so Windows may warn that it does not know it.
 - No free VPN, RGB lighting, mods or crypto wallet, which Opera GX does have.
 - No store button for extensions, no extension buttons in the toolbar, and no screen to view saved passwords.
+- The pop-up blocker does not stop everything: a site can still send the tab you are in to an advertiser that is not on the block list.
 - The Balanced graphics mode uses more CPU for video than Fastest does. Pick Fastest for games and 3D pages.
 
 ## Install
