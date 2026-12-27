@@ -52,7 +52,7 @@ How it stays low:
 
 ## Features
 
-Everything here is in the current Windows version (0.2.1), unless it says *next version*.
+Everything here is in the current Windows version, 0.2.2.
 
 **Performance**
 - RAM limiter, CPU limiter and network limiter
@@ -64,21 +64,22 @@ Everything here is in the current Windows version (0.2.1), unless it says *next 
 - Four workspaces, tab islands (groups), pinned tabs, split screen and tab search
 - A tab strip that scrolls when you have many tabs
 - Private tabs, with cookies of their own and nothing kept in the history
-- Reopen closed tabs with Ctrl+Shift+T. *Next version: also after a restart, at the old place*
+- Reopen closed tabs with Ctrl+Shift+T, at their old place, also after a restart
 - Asks before closing a tab that plays sound or has a form you filled in
-- *Next version:* a line on each tab that shows whether it is loaded or asleep
+- A line on each tab that shows whether it is loaded or asleep
 
 **Getting around**
 - An address bar that completes the sites you visit most and lists open tabs and recent pages
-- Bookmark bar. *Next version: bookmark folders*
+- Bookmark bar with folders
 - Sidebar with Discord, WhatsApp, Telegram, X, Twitch, a music player and an AI assistant. Remove what you do not use, or hide the whole bar
 - Mouse gestures, and a panic button (F12)
 - Search with Google, DuckDuckGo, Bing, Brave Search or Startpage
-- *Next version:* a button to make Ferrite the default browser
+- A button to make Ferrite the default browser
 
 **Media**
 - Chromecast mirroring, see [Casting](#casting)
 - Pop-out video
+- The light YouTube player and the full page share the time, so you can switch in the middle of a video
 - YouTube Music that plays songs instead of videos and keeps playing in the background
 - Snapshots of a page, and PDFs from sites or from your PC
 
@@ -90,7 +91,7 @@ Everything here is in the current Windows version (0.2.1), unless it says *next 
 **2FA codes**
 - A built-in authenticator: scan the QR code on a page or paste the key, and click a code to copy it
 - The keys are encrypted by Windows for your user, and copied codes stay out of the clipboard history
-- *Next version:* sync with Ferrite on your phone, directly over your Wi-Fi, encrypted and without a server
+- Sync with Ferrite on your phone, directly over your Wi-Fi, encrypted and without a server
 
 **Moving in**
 - Import from Opera GX: bookmarks, history, passwords, form data, sign-ins, extensions and open tabs
@@ -123,7 +124,7 @@ The Android version is new, and it uses Firefox's engine (GeckoView).
 - uBlock Origin, installed from Mozilla with one tap
 - Music keeps playing with the screen off, with controls in the notification
 - 2FA codes, one tap from the address bar, with screenshots blocked
-- Syncs 2FA codes with Ferrite for Windows, from the *next* Windows version on
+- Syncs 2FA codes with Ferrite for Windows
 - Tells you about new versions
 
 **So far it has only been tested on a virtual phone**, so expect rough edges. It is not tuned for low memory the way the Windows version is. There is no version for iPhone.
