@@ -52,7 +52,7 @@ How it stays low:
 
 ## Features
 
-Everything here is in the current Windows version, 0.2.3.
+Everything here is in the current Windows version, 0.2.4.
 
 **Performance**
 - RAM limiter, CPU limiter and network limiter
@@ -63,6 +63,7 @@ Everything here is in the current Windows version, 0.2.3.
 **Tabs**
 - Four workspaces, tab islands (groups), pinned tabs, split screen and tab search
 - A tab strip that scrolls when you have many tabs
+- Separate windows: drag a tab out to give it its own window, and drop it on the tabs of another window to put it back. The page is not loaded again, so music keeps playing and typed text stays. A second window adds about 6 MB (measured with two simple pages), and all windows come back after a restart
 - Private tabs, with cookies of their own and nothing kept in the history
 - Reopen closed tabs with Ctrl+Shift+T, at their old place, also after a restart
 - Asks before closing a tab that plays sound or has a form you filled in
